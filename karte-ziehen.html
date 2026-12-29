@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- VORSCHAU-MODUS: vor dem Livegang entfernen (siehe CLAUDE.md) -->
+<meta name="robots" content="noindex, nofollow">
+<title>Deine Impulskarte ziehen · Schule für Lebensmentoren</title>
+<meta name="description" content="Atme tief durch, denk an dich und zieh deine persönliche Impulskarte. Jede Karte öffnet das Portal in ihre eigene Welt.">
+<meta name="theme-color" content="#170c20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/impulskarten.css">
+</head>
+<body>
+<main class="spiel" data-phase="laden">
+  <div class="welt" aria-hidden="true"><img alt=""><video muted loop playsinline preload="none"></video></div>
+  <canvas class="tisch" aria-hidden="true"></canvas>
+  <div class="schleier" aria-hidden="true"></div>
+
+  <header class="kopf">
+    <a class="zurueck" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Schule für Lebensmentoren</span></a>
+    <button class="mischen" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2 1 4.3 2.6l2.6 4.8C14.5 16 15.7 17 17.7 17H21M3 17h3.5c1.4 0 2.4-.5 3.2-1.3M13.8 8.3C14.7 7.5 15.8 7 17.7 7H21M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span>Neu mischen</span></button>
+  </header>
+
+  <div class="ansage">
+    <h1>Was brauche ich jetzt?</h1>
+    <p class="satz" aria-live="polite">Atme tief durch. Die Karten werden für dich gemischt.</p>
+  </div>
+  <p class="hinweis"></p>
+
+  <!-- Für Tastatur und Vorleseprogramme; ohne 3D-Grafik werden diese Karten sichtbar -->
+  <div class="wahl" role="group" aria-label="Verdeckte Karten"></div>
+
+  <div class="buehne" aria-hidden="true">
+    <div class="karte"><div class="kern">
+      <div class="seite vorne"><img alt=""><i class="glanz"></i></div>
+      <div class="seite hinten"><img src="assets/impulskarten/karten/rueckseite.webp" alt=""><i class="glanz"></i></div>
+    </div></div>
+  </div>
+
+  <article class="botschaft" tabindex="-1" aria-live="polite"></article>
+  <div class="tasten">
+    <button class="taste voll nochmal" type="button">Noch eine Karte<span class="lang">&nbsp;ziehen</span></button>
+    <a class="taste" href="index.html#kontakt">Maria<span class="lang">&nbsp;dazu</span>&nbsp;fragen</a>
+    <button class="taste rund gross" type="button" aria-label="Text größer lesen" aria-expanded="false">Aa</button>
+  </div>
+  <p class="recht">Dient dem Wohlbefinden und ersetzt keinen Arztbesuch.</p>
+  <noscript><p class="ohnejs">Bitte JavaScript einschalten, damit die Karten gemischt werden können.</p></noscript>
+</main>
+<script src="assets/js/impulskarten-daten.js"></script>
+<script src="assets/js/impulskarten.js"></script>
+</body>
+</html>
