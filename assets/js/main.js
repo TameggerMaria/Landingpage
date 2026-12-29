@@ -45,7 +45,7 @@ if (form) {
     e.preventDefault();
     const v = id => document.getElementById(id).value;
     const body = `Name: ${v('n')}\nTelefon: ${v('t')}\nE-Mail: ${v('e')}\nInteresse: ${v('i')}\n\n${v('m')}`;
-    location.href = `mailto:tamegger.wellnesshome@aon.at?subject=${encodeURIComponent('Anfrage: ' + v('i'))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:tamegger.wellnesshome@gmail.com?subject=${encodeURIComponent('Anfrage: ' + v('i'))}&body=${encodeURIComponent(body)}`;
   });
 }
 
