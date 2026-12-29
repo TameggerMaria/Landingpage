@@ -1,8 +1,8 @@
-/* Impulskarten-Spiel (karte-ziehen.html). Farben wie in style.css, dazu Nacht und Gold für den Kartentisch */
+/* Impulskarten-Spiel (karte-ziehen.html). Schriften und Gelb wie in seite.css, dazu Nacht und Gold für den Kartentisch */
 :root{--plum:#4a2b5c;--plum-deep:#2e1a3a;--nacht:#170c20;--lilac:#e9e1f2;--cream:#faf7f2;--ink:#2a2430;--gold:#e2bd7c;--farbe:#e2bd7c;--kh:600px;--kw:calc(var(--kh)*.5625)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;background:var(--nacht);overscroll-behavior:none}
-body{font-family:Inter,system-ui,sans-serif;color:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 .spiel{position:fixed;inset:0;overflow:hidden;user-select:none;-webkit-user-select:none}
 .welt,.welt>*,.tisch,.schleier{position:absolute;inset:0;width:100%;height:100%}
 .welt{visibility:hidden;transform-origin:50% 45%}
@@ -17,14 +17,14 @@ body{font-family:Inter,system-ui,sans-serif;color:var(--cream);line-height:1.55;
 
 /* Kopf und Ansage */
 .kopf{position:absolute;z-index:6;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top)) 18px 0}
-.kopf a,.kopf button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(23,12,32,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--cream);font:500 .88rem Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,opacity .4s}
+.kopf a,.kopf button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid rgba(255,255,255,.16);background:rgba(23,12,32,.42);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--cream);font:500 .88rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,opacity .4s}
 .kopf a:hover,.kopf button:hover{background:rgba(74,43,92,.8)}
 .kopf button{white-space:nowrap}
 .kopf svg{width:17px;height:17px;flex:none}
 .mischen{opacity:0;pointer-events:none}
 [data-phase=wahl] .mischen{opacity:1;pointer-events:auto}
 .ansage{position:absolute;z-index:5;left:0;right:0;top:calc(9vh + 22px);text-align:center;padding:0 24px;pointer-events:none;transition:opacity .6s,transform .8s}
-.ansage h1{font:300 clamp(2rem,5.4vw,3.7rem)/1.08 Fraunces,Georgia,serif;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(10,4,16,.7);text-wrap:balance}
+.ansage h1{font:800 clamp(1.9rem,5.4vw,3.9rem)/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.03em;text-shadow:0 2px 30px rgba(10,4,16,.7);text-wrap:balance}
 .satz{margin-top:12px;font-size:clamp(1rem,1.6vw,1.16rem);color:#dccfe8;min-height:1.6em;text-shadow:0 1px 14px rgba(10,4,16,.8);transition:opacity .35s;text-wrap:balance}
 .satz.weg{opacity:0}
 .hinweis{position:absolute;z-index:5;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));text-align:center;padding:0 28px;font-size:.92rem;color:#c5b4d4;pointer-events:none;opacity:0;transition:opacity .8s;text-wrap:balance}
@@ -56,18 +56,18 @@ body{font-family:Inter,system-ui,sans-serif;color:var(--cream);line-height:1.55;
 /* Lesen */
 .tasten{position:absolute;z-index:6;left:0;right:0;bottom:calc(38px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:10px;padding:0 12px;opacity:0;transform:translateY(20px);pointer-events:none;visibility:hidden;transition:opacity .6s,transform .6s,visibility 0s .6s}
 [data-phase=lesen] .tasten{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition-delay:0s}
-.taste{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid rgba(255,255,255,.34);background:rgba(23,12,32,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:500 .95rem Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,transform .25s;white-space:nowrap}
+.taste{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;border:1px solid rgba(255,255,255,.34);background:rgba(23,12,32,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font:500 .95rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,transform .25s;white-space:nowrap}
 .taste:hover{background:rgba(74,43,92,.9);transform:translateY(-2px)}
-.taste.voll{background:var(--cream);color:var(--plum-deep);border-color:transparent}
+.taste.voll{background:#ffc93c;color:#2a0f3d;border-color:transparent}
 .taste.voll:hover{background:#fff}
-.taste.rund{padding:0;width:48px;flex:none;font-family:Fraunces,Georgia,serif;font-size:1.08rem}
+.taste.rund{padding:0;width:48px;flex:none;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.08rem}
 .recht{position:absolute;z-index:6;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom));text-align:center;font-size:.74rem;color:#e2d6ec;opacity:0;transition:opacity .6s;pointer-events:none}
 [data-phase=lesen] .recht{opacity:.85}
 .botschaft{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);user-select:text;-webkit-user-select:text}
 .botschaft.offen{z-index:7;clip-path:none;width:auto;height:auto;overflow:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:min(620px,calc(100vw - 28px));max-height:calc(100vh - 210px);max-height:calc(100dvh - 210px);background:#f7f4ec;color:var(--ink);border-radius:24px;padding:34px 28px;font-size:1.32rem;line-height:1.55;box-shadow:0 14px 60px rgba(10,4,16,.55);outline:none}
-.botschaft h2{font:400 2rem/1.15 Fraunces,Georgia,serif;color:var(--plum);margin-bottom:14px;overflow-wrap:anywhere;hyphens:auto}
+.botschaft h2{font:800 2rem/1.1 "Bricolage Grotesque",system-ui,sans-serif;color:var(--plum);margin-bottom:14px;overflow-wrap:anywhere;hyphens:auto}
 .botschaft p+p{margin-top:16px}
-.botschaft .impuls{font:italic 400 1.42rem/1.35 Fraunces,Georgia,serif;color:var(--plum)}
+.botschaft .impuls{font:800 1.42rem/1.25 "Bricolage Grotesque",system-ui,sans-serif;color:var(--plum)}
 .botschaft small{font-size:1rem;color:#6b6372}
 .ohnejs{position:absolute;inset:40% 24px auto;text-align:center}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}

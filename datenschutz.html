@@ -23,32 +23,27 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/seite.css">
 </head>
 <body>
-
 <header class="scrolled" data-solid>
-  <div class="wrap nav">
-    <a href="index.html" class="brand">
-      <img src="assets/img/logo.webp" alt="Logo Schule für Lebensmentoren">
-      <span>Schule für Lebensmentoren<small>Maria Tamegger</small></span>
-    </a>
+  <div class="nav">
+    <a href="index.html" class="marke"><img src="assets/img/logo.webp" alt=""><span>Schule für<br>Lebensmentoren</span></a>
     <button class="burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="menu">
+      <li><a href="karte-ziehen.html">Karte ziehen</a></li>
       <li><a href="index.html#lehrgang">Diplomlehrgang</a></li>
       <li><a href="index.html#angebote">Angebote</a></li>
       <li><a href="index.html#workshops">Workshops</a></li>
       <li><a href="index.html#hildegard">Hildegard</a></li>
-      <li><a href="karte-ziehen.html">Karte ziehen</a></li>
       <li><a href="index.html#ueber-mich">Über mich</a></li>
-      <li><a href="index.html#kontakt" class="btn btn-primary">Erstgespräch vereinbaren</a></li>
+      <li><a href="index.html#kontakt" class="knopf">Erstgespräch vereinbaren</a></li>
     </ul>
   </div>
 </header>
-
-<main class="legal">
-  <div class="wrap">
+<main class="breite recht">
+  <div>
     <h1>Datenschutzerklärung</h1>
 
     <p class="note"><strong>Vorlage:</strong> Diese Erklärung passt zur aktuellen technischen Umsetzung: keine Cookies, kein Tracking, Kontakt per E-Mail. Gelb markierte Stellen hängen vom gewählten Hosting ab. Vor dem Livegang rechtlich prüfen lassen und diesen Hinweis entfernen.</p>
@@ -90,16 +85,12 @@
     </ul>
     <p>Wenden Sie sich dazu einfach an die oben genannten Kontaktdaten. Wenn Sie glauben, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt, können Sie sich bei der Aufsichtsbehörde beschweren: Österreichische Datenschutzbehörde, Barichgasse 40–42, 1030 Wien, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>.</p>
 
-    <p style="margin-top:40px;font-size:.88rem">Stand: <span class="todo">[Datum beim Livegang eintragen]</span></p>
+    <p style="margin-top:40px">Stand: <span class="todo">[Datum beim Livegang eintragen]</span></p>
   </div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="f-bottom" style="margin-top:0;border-top:0;padding-top:0"><span>© <span id="yr"></span> Schule für Lebensmentoren · Maria Tamegger</span><span><a href="index.html">Startseite</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
-  </div>
+<footer class="kurz">
+  <div class="breite ganz-unten"><span>© <span id="yr"></span> Schule für Lebensmentoren · Maria Tamegger</span><span><a href="index.html">Startseite</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
 </footer>
-
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

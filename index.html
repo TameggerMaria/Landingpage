@@ -24,411 +24,193 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="assets/css/seite.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
 <header id="top">
-  <div class="wrap nav">
-    <a href="#top" class="brand">
-      <img src="assets/img/logo.webp" alt="Logo Schule für Lebensmentoren">
-      <span>Schule für Lebensmentoren<small>Maria Tamegger</small></span>
-    </a>
+  <div class="nav">
+    <a href="#top" class="marke"><img src="assets/img/logo.webp" alt=""><span>Schule für<br>Lebensmentoren</span></a>
     <button class="burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
     <ul class="menu">
+      <li><a href="karte-ziehen.html">Karte ziehen</a></li>
       <li><a href="#lehrgang">Diplomlehrgang</a></li>
       <li><a href="#angebote">Angebote</a></li>
       <li><a href="#workshops">Workshops</a></li>
       <li><a href="#hildegard">Hildegard</a></li>
-      <li><a href="karte-ziehen.html">Karte ziehen</a></li>
       <li><a href="#ueber-mich">Über mich</a></li>
-      <li><a href="#kontakt" class="btn btn-primary">Erstgespräch vereinbaren</a></li>
+      <li><a href="#kontakt" class="knopf">Erstgespräch vereinbaren</a></li>
     </ul>
   </div>
 </header>
+<main>
+<section class="start" aria-label="Willkommen">
+  <div class="ring"><img class="schale" src="assets/bilder/s-veilchen.webp" alt=""><img class="schale" src="assets/bilder/s-impatiens.webp" alt=""><img class="schale" src="assets/bilder/s-apfel.webp" alt=""><img class="schale" src="assets/bilder/s-schlehe.webp" alt=""><img class="schale" src="assets/bilder/s-immergruen.webp" alt=""><img class="schale" src="assets/bilder/s-ginster.webp" alt=""><img class="schale" src="assets/bilder/s-ahorn.webp" alt=""><img class="schale" src="assets/bilder/s-kastanie.webp" alt=""><img class="schale" src="assets/bilder/s-kirsch.webp" alt=""><img class="schale" src="assets/bilder/s-wegwarte.webp" alt=""><img class="schale" src="assets/bilder/s-koenigskerze.webp" alt=""><img class="schale" src="assets/bilder/s-ulme.webp" alt=""></div>
+  <div class="start-mitte">
+    <h1>Der kleine Jakobsweg zu dir selbst.</h1>
+    <p class="lead">Ganzheitliche Begleitung mit der Kraft heimischer Blüten und Pflanzen. Als Ausbildung zum Diplom-Lebensmentor, in der Einzelberatung oder im Workshop, in St. Veit an der Glan und online.</p>
+    <div class="knoepfe"><a href="karte-ziehen.html" class="zieh"><i></i><i></i><i></i><span class="knopf">Impulskarte ziehen</span></a><a href="#lehrgang" class="knopf leer">Zum Diplomlehrgang</a></div>
+  </div>
+</section>
+<section class="karten" id="impulskarte"><div class="breite">
+  <div><h2>Was brauchen Sie gerade?</h2><p class="lead">Atmen Sie tief durch und ziehen Sie Ihre persönliche Karte. Hinter jeder der 23 Karten öffnet sich ein Portal in ihre eigene Welt.</p><a href="karte-ziehen.html" class="knopf">Karte ziehen</a></div>
+  <a class="portal" href="karte-ziehen.html" tabindex="-1" aria-hidden="true"><div class="loch"><video muted loop playsinline preload="none" poster="assets/impulskarten/welten/welt-08-hoch.webp" src="assets/impulskarten/welten/welt-08-hoch.mp4"></video></div><i style="--n:-2"></i><i style="--n:-1"></i><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i></a>
+</div></section>
+<div class="breite belege"><p><b>Seit 1983</b><span>Praxiserfahrung</span></p><p><b>4. Generation</b><span>Naturheilwissen</span></p><p><b>Live &amp; Online</b><span>Präsenz + Zoom</span></p><p><b>Hildegard von Bingen</b><span>Botschafterin</span></p></div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="reveal">
-      <div class="eyebrow">Bachblüten · Blütenessenzen · Energiearbeit</div>
-      <h1>Der kleine Jakobsweg <em>zu dir selbst.</em></h1>
-      <p class="lead">Ganzheitliche Begleitung mit der Kraft heimischer Blüten und Pflanzen. Als Ausbildung zum Diplom-Lebensmentor, in der Einzelberatung oder im Workshop, in St. Veit an der Glan und online.</p>
-      <div class="hero-ctas">
-        <a href="#lehrgang" class="btn btn-primary">Zum Diplomlehrgang
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#angebote" class="btn btn-ghost">Angebote entdecken</a>
-      </div>
-      <div class="trust">
-        <div><b>Seit 1983</b>Praxiserfahrung</div>
-        <div><b>4. Generation</b>Naturheilwissen</div>
-        <div><b>Live &amp; Online</b>Präsenz + Zoom</div>
-      </div>
-    </div>
-    <div class="hero-visual reveal">
-      <div class="img-main">
-        <img src="assets/img/veilchen-amethyst.webp" alt="Veilchen mit Amethyst">
-      </div>
-      <div class="badge-float b1"><strong>40+</strong><span>Jahre Erfahrung<br>mit Bachblüten</span></div>
-      <div class="badge-float b2"><strong>✦</strong><span>Hildegard von Bingen<br>Botschafterin</span></div>
-    </div>
+<section class="breite luft haltung">
+  <div class="stapel"><img loading="lazy" class="abzug a" src="assets/bilder/veilchen.webp" alt="Violette Veilchen"><img loading="lazy" class="abzug b" src="assets/bilder/bluetenglas.webp" alt="Einmachgläser voller Wiesenblumen"><img loading="lazy" class="abzug c" src="assets/bilder/veilchenschale.webp" alt="Veilchen in einer Wasserschale in der Sonne"></div>
+  <div>
+    <blockquote>„Blumen sind die Sterne der Erde und die Sterne sind die Blumen des Himmels.“</blockquote><cite>Paracelsus</cite>
+    <h2>Mehr Lebensqualität aus der Natur</h2>
+    <p>Bachblüten und Blütenessenzen unserer Heimat, in liebevoller Handarbeit hergestellt, begleiten uns mit ihrem ganz eigenen Wesen. Wer sie als Pflanze in der Natur kennenlernt, versteht Gesundheit, Krise und Wandlung auf neue Weise.</p>
+    <p>Als ganzheitliche Naturheiltherapeutin bin ich Ihr Coach, Ihre Mentorin und Ihre Ausbildungsleiterin. Mein Ziel ist, dass Sie Ihre <strong>Eigenkompetenz</strong> stärken und für sich und Ihre Lieben selbst gute Antworten finden.</p>
   </div>
 </section>
 
-<!-- INTRO -->
-<section class="intro">
-  <div class="wrap intro-grid">
-    <div class="reveal">
-      <p class="quote">„Blumen sind die Sterne der Erde und die Sterne sind die Blumen des Himmels.“<cite>Paracelsus</cite></p>
+<section class="weg luft" id="lehrgang"><div class="breite">
+  <div class="zeile"><h2>Diplomlehrgang Bachblüten &amp; Energiearbeit</h2><p class="lead">„Mein kleiner Jakobsweg, der Weg zu mir selbst“: So beschreiben begeisterte Teilnehmerinnen und Teilnehmer diesen Lehrgang. Am Ende steht der Abschluss zum Dipl. Lebensmentor nach Maria Tamegger.</p></div>
+  <div class="pfad reveal">
+    <svg class="quer" viewBox="0 0 1200 330" preserveAspectRatio="none" aria-hidden="true"><path class="linie" pathLength="1" vector-effect="non-scaling-stroke" d="M-300 250C-160 330 10 260 110 190S300 30 420 110 600 330 730 214 900 40 1030 138 1300 210 1500 60"/></svg>
+    <svg class="hoch" viewBox="0 0 120 800" preserveAspectRatio="none" aria-hidden="true"><path class="linie" pathLength="1" vector-effect="non-scaling-stroke" d="M62 40C130 130 -10 180 62 280S130 400 62 510 0 640 62 740"/></svg>
+    <ol class="stationen">
+      <li><img loading="lazy" src="assets/bilder/s-sternkreis.webp" alt="Mosaik mit den zwölf Sternzeichen"><b>12</b><p>Heiler im Horoskop: Start mit Modul I</p></li>
+      <li><img loading="lazy" src="assets/bilder/margeriten.webp" alt="Margeriten auf der Wiese"><b>2</b><p>Module mit je 2 Präsenz-Seminartagen in der Natur</p></li>
+      <li><img loading="lazy" src="assets/bilder/s-tablett.webp" alt="Vier Blütenschalen auf einem goldenen Tablett"><b>10</b><p>Zoom-Meetings: lernen bequem von zu Hause aus</p></li>
+      <li><img loading="lazy" src="assets/bilder/s-kranz.webp" alt="Bunter Kräuterkranz"><b>Dipl.</b><p>Abschlussprüfung zum Dipl. Lebensmentor</p></li>
+    </ol>
+  </div>
+  <div class="listen">
+      <div><h3>Was Sie mitnehmen</h3><ul>
+        <li>Sicherer, vielseitiger Umgang mit Bachblüten und speziellen Blütenkombinationen</li>
+        <li>Anwendung für sich selbst, Ihre Familie, Freunde und Klienten</li>
+        <li>Fachliche Kompetenz für die Arbeit in Apotheken oder in eigener Praxis</li>
+        <li>Kräuterpfade, Kräutergärten, Naturwiesen und Wälder hautnah erleben</li>
+        <li>Ein starkes Jahr, das Sie sich selbst schenken</li></ul></div>
+      <div><h3>Für wen ist der Lehrgang?</h3><ul>
+        <li>Für alle, die bereit sind zu lernen</li>
+        <li>Für Menschen, die offen sind (oder werden wollen) für die Wunder der Natur</li>
+        <li>Für alle, die mit allen Sinnen lauschen möchten</li>
+        <li>Für alle, die ihre Eigenkompetenz stärken und Antworten für diese Zeit finden wollen</li>
+        <li>Ohne Vorkenntnisse. Heimstudium nach Literaturliste</li></ul></div>
     </div>
-    <div class="reveal">
-      <div class="eyebrow">Meine Philosophie</div>
-      <h2 style="margin-bottom:22px">Mehr Lebensqualität aus der Natur</h2>
-      <p>Bachblüten und Blütenessenzen unserer Heimat, in liebevoller Handarbeit hergestellt, begleiten uns mit ihrem ganz eigenen Wesen. Wer sie als Pflanze in der Natur kennenlernt, versteht Gesundheit, Krise und Wandlung auf neue Weise.</p>
-      <p>Als ganzheitliche Naturheiltherapeutin bin ich Ihr Coach, Ihre Mentorin und Ihre Ausbildungsleiterin. Mein Ziel ist, dass Sie Ihre <strong>Eigenkompetenz</strong> stärken und für sich und Ihre Lieben selbst gute Antworten finden.</p>
-    </div>
+  <div class="ende"><p><strong>Nächster Lehrgangsstart: Termine auf Anfrage.</strong>Anmeldung gerne mit einer kurzen Bewerbung per E-Mail oder nach einem telefonischen Vorgespräch.</p><a href="#kontakt" class="knopf">Platz anfragen</a></div>
+</div></section>
+
+<section class="breite luft" id="angebote">
+  <div class="zeile"><h2>Was ich für Sie tun kann</h2><p class="lead">Persönlich, individuell abgestimmt und mit viel Sorgfalt: für Menschen, für Tiere und für Ihr Zuhause.</p></div>
+  <div class="angebote">
+    <a class="ang gross" href="https://www.spagyrik.at" target=_blank rel=noopener><div class="bild"><img loading="lazy" src="assets/bilder/elixier.webp" alt="Zwei Glasschalen mit Blütenessenzen auf einem goldenen Tablett im Freien" style="object-position:50% 60%"><span class="schild" role="heading" aria-level="3">Marias Blüten der Achtsamkeit</span></div><p>Eigene Blütenessenzen, von Hand gefertigt. Fertige Mischungen erhalten Sie in der Fischl Apotheke in Klagenfurt oder online über spagyrik.at.</p><span class="mehr">Jetzt bestellen</span></a>
+    <a class="ang mittel" href="#lebensflasche"><div class="bild"><img loading="lazy" src="assets/bilder/flaeschchen.webp" alt="Korb voller Blütenessenz-Fläschchen auf violettem Tuch" style="object-position:50% 50%"><span class="schild" role="heading" aria-level="3">Persönliche Lebensflasche</span></div><p>Astrologie und Bachblüten: Die „12 Heiler in Ihrem Horoskop“ nach Dr. Bach als persönliche Meistermischung, auf Wunsch auch als Auraspray.</p><span class="mehr">Mehr erfahren</span></a>
+    <a class="ang klein" href="#kontakt"><div class="bild"><img loading="lazy" src="assets/bilder/kamin.webp" alt="Mörser auf goldenem Tablett vor dem Kaminfeuer" style="object-position:50% 60%"><span class="schild" role="heading" aria-level="3">Energetischer Hausputz</span></div><p>Meisterkreis-Service nach dem 5-Säulen-Modell: Räuchern mit Buchenzunder und persönlich abgestimmten Mischungen. Für Wohnung, Haus, Geschäft, Stall und Tiere.</p><span class="mehr">Termin anfragen</span></a>
+    <a class="ang klein" href="https://maria.tamegger.vitarights-partner.de/" target=_blank rel=noopener><div class="bild"><img loading="lazy" src="assets/bilder/pfauenauge.webp" alt="Zwei Tagpfauenaugen auf rosa Blüten" style="object-position:50% 50%"><span class="schild" role="heading" aria-level="3">Biophotonik</span></div><p>Das Leuchten allen Lebens: Die Harmonisierung des Lichtenergie-Haushalts als Schlüssel zu mehr Lebensqualität. Als Vitarights-Partnerin berate ich Sie gerne.</p><span class="mehr">Zum Partnerportal</span></a>
+    <a class="ang klein" href="#kontakt"><div class="bild"><img loading="lazy" src="assets/bilder/wegwarte.webp" alt="Blaue Wegwarten und gelbe Färberkamille" style="object-position:38% 50%"><span class="schild" role="heading" aria-level="3">Cranio Sacral &amp; Coaching</span></div><p>Cranio Sacral Balancing, VAK-Coaching mit Heilzahlen, Wachsheilungen nach altem Wissen sowie Interpretation der Aura mit individuellen Schutzsprays.</p><span class="mehr">Beratung anfragen</span></a>
+    <a class="ang klein" href="#kontakt"><div class="bild"><img loading="lazy" src="assets/bilder/maria-werk.webp" alt="Maria Tamegger beim Basteln mit Naturmaterialien" style="object-position:44% 40%"><span class="schild" role="heading" aria-level="3">Vorträge für Ihre Gruppe</span></div><p>Als Referentin der Volkshochschule Kärnten und der Freunde Naturgemäßer Lebensweise (FNL) komme ich gerne auch zu Ihrem Verein oder Ihrer Veranstaltung.</p><span class="mehr">Vortrag anfragen</span></a>
   </div>
 </section>
 
-<!-- LEHRGANG -->
-<section class="course" id="lehrgang">
-  <div class="wrap">
-    <div class="course-head reveal">
-      <div>
-        <div class="eyebrow">Diplomlehrgang</div>
-        <h2>Bachblüten &amp; Energiearbeit</h2>
-      </div>
-      <p class="lead">„Mein kleiner Jakobsweg, der Weg zu mir selbst“: So beschreiben begeisterte Teilnehmerinnen und Teilnehmer diesen Lehrgang. Am Ende steht der Abschluss zum Dipl. Lebensmentor nach Maria Tamegger.</p>
-    </div>
-
-    <div class="course-grid reveal">
-      <div class="fact"><div class="num">2</div><p>Module mit je 2 Präsenz-Seminartagen in der Natur</p></div>
-      <div class="fact"><div class="num">10</div><p>Zoom-Meetings: lernen bequem von zu Hause aus</p></div>
-      <div class="fact"><div class="num">12</div><p>Heiler im Horoskop: Start mit Modul I</p></div>
-      <div class="fact"><div class="num">Dipl.</div><p>Abschlussprüfung zum Dipl. Lebensmentor</p></div>
-    </div>
-
-    <div class="course-cols">
-      <div class="reveal">
-        <h3 style="margin-bottom:18px">Was Sie mitnehmen</h3>
-        <ul class="check">
-          <li>Sicherer, vielseitiger Umgang mit Bachblüten und speziellen Blütenkombinationen</li>
-          <li>Anwendung für sich selbst, Ihre Familie, Freunde und Klienten</li>
-          <li>Fachliche Kompetenz für die Arbeit in Apotheken oder in eigener Praxis</li>
-          <li>Kräuterpfade, Kräutergärten, Naturwiesen und Wälder hautnah erleben</li>
-          <li>Ein starkes Jahr, das Sie sich selbst schenken</li>
-        </ul>
-      </div>
-      <div class="reveal">
-        <h3 style="margin-bottom:18px">Für wen ist der Lehrgang?</h3>
-        <ul class="check">
-          <li>Für alle, die bereit sind zu lernen</li>
-          <li>Für Menschen, die offen sind (oder werden wollen) für die Wunder der Natur</li>
-          <li>Für alle, die mit allen Sinnen lauschen möchten</li>
-          <li>Für alle, die ihre Eigenkompetenz stärken und Antworten für diese Zeit finden wollen</li>
-          <li>Ohne Vorkenntnisse. Heimstudium nach Literaturliste</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="course-cta reveal">
-      <p><strong style="color:#fff">Nächster Lehrgangsstart: Termine auf Anfrage.</strong><br>Anmeldung gerne mit einer kurzen Bewerbung per E-Mail oder nach einem telefonischen Vorgespräch.</p>
-      <a href="#kontakt" class="btn btn-primary">Platz anfragen</a>
-    </div>
+<section class="flasche luft" id="lebensflasche"><div class="breite">
+  <div>
+    <h2>Eine Mischung, die nur Ihr Leben schreibt.</h2>
+    <p class="lead" style="margin-top:22px">Ihre Sonne und Ihre Planeten stehen im Mittelpunkt. Die Lebensflasche begleitet Sie wie ein Schlüssel bei Fragen zu Partnerschaft, Beruf und Berufung, Geld, Gesundheit und Lebensfreude, und in schwierigen Zeiten.</p>
+    <ol class="schritte">
+      <li><b>Daten schicken</b>Geburtsdatum, genaue Geburtszeit (erhältlich beim Standesamt) und Geburtsort, per E-Mail, SMS oder WhatsApp.</li>
+      <li><b>Horoskopbesprechung</b>Gemeinsam schauen wir auf Ihre „12 Heiler“ nach Dr. Bach: Was stärkt und nährt Sie jetzt?</li>
+      <li><b>Ihre Meistermischung</b>Ihre persönliche Bachblütenmischung, auf Wunsch ergänzt durch ein individuelles Auraspray.</li>
+    </ol>
+    <a href="#kontakt" class="knopf">Beratungstermin reservieren</a>
   </div>
+  <div class="rad"><img loading="lazy" src="assets/bilder/sternkreis-gross.webp" alt="Bodenmosaik mit den zwölf Sternzeichen rund um eine Sonne"><div class="bon"><span><b>€ 10,–</b>Gutschein für Ihre persönliche Erstberatung</span></div></div>
+</div></section>
+
+<section class="kurse luft" id="workshops"><div class="breite">
+  <div class="zeile"><h2>Gemeinsam lernen, erleben, verkosten</h2><p class="lead">Mit Begeisterung und im Miteinander geht vieles leichter. Kurzworkshops in kleinen Gruppen: Anmeldung erbeten, Teilnehmerzahl begrenzt.</p></div>
+  <div class="ws-filter" role="group" aria-label="Workshops filtern"><button class="active" data-f="all">Alle</button><button data-f="bach">Bachblüten</button><button data-f="hildegard">Hildegard</button><button data-f="raeuchern">Räuchern &amp; Rituale</button><button data-f="koerper">Körper</button></div>
+  <div class="ws-raster">
+      <article class="ws" data-c="bach"><img src="assets/bilder/schale-tal.webp" alt="Blüten in einer Wasserschale mit Blick auf die Landschaft" style="object-position:50% 72%" loading="lazy"><div><h3>Bachblüten &amp; Marias Blüten der Achtsamkeit in der Natur</h3><p>Ein Workshop im Freien mit dem Wunder der Blütenessenzen.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="bach"><img src="assets/bilder/glas-hoch.webp" alt="Einmachglas voller bunter Blüten" style="object-position:50% 55%" loading="lazy"><div><h3>Vitamine für die Seele</h3><p>Praktische Anwendung der Blütenessenzen, ganz einfach für die Hausapotheke.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="hildegard"><img src="assets/bilder/rosen.webp" alt="Rote, gelbe und rosa Rosen auf dem Holztisch" style="object-position:50% 40%" loading="lazy"><div><h3>Maitrunk, Herzwein, Nervenkeks &amp; „Die kleine Herzkur“</h3><p>Hilfreich bei Überforderung und Herzschmerz, von Liebeskummer bis Trauerarbeit. Mit Verkostung.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="hildegard koerper"><img src="assets/bilder/enzian.webp" alt="Aufrecht blühender gelber Enzian im Garten" style="object-position:50% 35%" loading="lazy"><div><h3>Unsere Wirbelsäule und die Geisteskräfte</h3><p>Nach Hildegard von Bingen. Freiwilliger Energieausgleich, begrenzte Teilnehmeranzahl.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="koerper"><img src="assets/bilder/moerser.webp" alt="Kräuter in einem weißen Mörser" style="object-position:50% 40%" loading="lazy"><div><h3>Wohlfühlarbeit &amp; geistige Aufrichtung der Wirbelsäule</h3><p>Kann bei Beckenschiefstand, Beinlängendifferenz oder Kieferproblemen hilfreich sein. Inklusive der 35 Tugenden.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="raeuchern"><img src="assets/bilder/feuer.webp" alt="Agni-Hotra-Feuer in der Kupferschale" style="object-position:50% 40%" loading="lazy"><div><h3>Räuchern, heilige Zeremonien &amp; Agni Hotra</h3><p>Energetischer Hausputz und das heilige Feuer im Kurzworkshop.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+      <article class="ws" data-c="raeuchern"><img src="assets/bilder/kraeutersalz.webp" alt="Kräuterkranz mit Mörser" style="object-position:50% 50%" loading="lazy"><div><h3>Heimische Räucherkräuter kennenlernen</h3><p>Spezielle Gewittermischung und Agni-Hotra-Praxis mit gemeinsamem Feuerritual.</p><a class="mehr" href="#kontakt">Anfragen</a></div></article>
+  </div>
+</div></section>
+
+<section class="breite luft" id="hildegard">
+  <div class="zeile"><h2>Vom Konsumenten zurück zum Ursprung</h2><p class="lead">Gemeinsam mit interessierten Menschen baue ich das Wissen der Hildegard von Bingen auf und stärke es: vom Feld bis auf den Teller, von der Quelle bis ins Glas.</p></div>
+  <div class="streifen"><img loading="lazy" class="abzug" src="assets/bilder/wiese.webp" alt="Gelbe Blumenwiese"><img loading="lazy" class="abzug" src="assets/bilder/traube.webp" alt="Blaue Trauben am Weinstock"><img loading="lazy" class="abzug" src="assets/bilder/destille.webp" alt="Kupferdestille mit Kräutern"><img loading="lazy" class="abzug" src="assets/bilder/kapuziner.webp" alt="Orange Kapuzinerkresse"><img loading="lazy" class="abzug" src="assets/bilder/kraeutersalz.webp" alt="Kräuter rund um einen Mörser"><img loading="lazy" class="abzug" src="assets/bilder/enzian.webp" alt="Gelber Enzian"></div>
+  <ul class="kette"><li>Biobauern, Feldfrüchte &amp; Gewürze</li><li>Hildegard-Dinkel &amp; Mühlentechnik</li><li>Quitte, Mispel, Edelkastanie &amp; Kornelkirsche</li><li>Heilkräuter &amp; Sträucher</li><li>Vom Imker zum Honig</li><li>Artgerechte Tierhaltung</li><li>Wasser als Quelle allen Lebens</li><li>Heimische Winzer</li><li>Ärzte für den Hildegard-Aderlass</li><li>Apotheken &amp; Naturkostläden</li><li>Ernährungsumstellung &amp; Entlastungstage</li><li>Regionale Gastronomie</li></ul>
+  <a href="#workshops" class="knopf">Hildegard-Workshops ansehen</a>
 </section>
 
-<!-- ANGEBOTE -->
-<section id="angebote">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Einzelberatung &amp; Coaching</div>
-      <h2>Was ich für Sie tun kann</h2>
-      <p class="lead" style="margin-top:16px">Persönlich, individuell abgestimmt und mit viel Sorgfalt: für Menschen, für Tiere und für Ihr Zuhause.</p>
-    </div>
-    <div class="cards">
-      <article class="card reveal">
-        <div class="img"><img src="assets/img/impatiens-hochosterwitz.webp" alt="Impatiens-Blüte nahe Hochosterwitz"></div>
-        <div class="body">
-          <span class="tag">Beratung</span>
-          <h3>Persönliche Lebensflasche</h3>
-          <p>Astrologie und Bachblüten: Die „12 Heiler in Ihrem Horoskop“ nach Dr. Bach als persönliche Meistermischung, auf Wunsch auch als Auraspray.</p>
-          <a href="#lebensflasche" class="more">Mehr erfahren →</a>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="img"><img src="assets/img/harmoniesteine.webp" alt="Harmoniesteine für das Eigenheim"></div>
-        <div class="body">
-          <span class="tag">Service vor Ort</span>
-          <h3>Energetischer Hausputz</h3>
-          <p>Meisterkreis-Service nach dem 5-Säulen-Modell: Räuchern mit Buchenzunder und persönlich abgestimmten Mischungen. Für Wohnung, Haus, Geschäft, Stall und Tiere.</p>
-          <a href="#kontakt" class="more">Termin anfragen →</a>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="img"><img src="assets/img/marias-blueten-der-achtsamkeit.webp" alt="Marias Blüten der Achtsamkeit"></div>
-        <div class="body">
-          <span class="tag">Produkte</span>
-          <h3>Marias Blüten der Achtsamkeit</h3>
-          <p>Eigene Blütenessenzen, von Hand gefertigt. Fertige Mischungen erhalten Sie in der Fischl Apotheke in Klagenfurt oder online über spagyrik.at.</p>
-          <a href="https://www.spagyrik.at" target="_blank" rel="noopener" class="more">Jetzt bestellen →</a>
-        </div>
-      </article>
-      <article class="card icon-card reveal">
-        <div class="img"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
-        <div class="body">
-          <span class="tag">Energiearbeit</span>
-          <h3>Biophotonik</h3>
-          <p>Das Leuchten allen Lebens: Die Harmonisierung des Lichtenergie-Haushalts als Schlüssel zu mehr Lebensqualität. Als Vitarights-Partnerin berate ich Sie gerne.</p>
-          <a href="https://maria.tamegger.vitarights-partner.de/" target="_blank" rel="noopener" class="more">Zum Partnerportal →</a>
-        </div>
-      </article>
-      <article class="card icon-card reveal">
-        <div class="img"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><path d="M12 7v6M9 10h6"/></svg></div>
-        <div class="body">
-          <span class="tag">Körper &amp; Geist</span>
-          <h3>Cranio Sacral &amp; Coaching</h3>
-          <p>Cranio Sacral Balancing, VAK-Coaching mit Heilzahlen, Wachsheilungen nach altem Wissen sowie Interpretation der Aura mit individuellen Schutzsprays.</p>
-          <a href="#kontakt" class="more">Beratung anfragen →</a>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="img"><img src="assets/img/homoeopathie-hausgarten.webp" alt="Homöopathie für den Hausgarten"></div>
-        <div class="body">
-          <span class="tag">Vorträge</span>
-          <h3>Vorträge für Ihre Gruppe</h3>
-          <p>Als Referentin der Volkshochschule Kärnten und der Freunde Naturgemäßer Lebensweise (FNL) komme ich gerne auch zu Ihrem Verein oder Ihrer Veranstaltung.</p>
-          <a href="#kontakt" class="more">Vortrag anfragen →</a>
-        </div>
-      </article>
-    </div>
+<section class="maria luft" id="ueber-mich"><div class="breite">
+  <div class="fotos"><img loading="lazy" class="abzug f1" src="assets/bilder/maria-blumen.webp" alt="Maria Tamegger mit einem großen Strauß gelber Blumen auf der Terrasse" style="object-position:50% 40%"><img loading="lazy" class="abzug f2" src="assets/img/marias-blueten-der-achtsamkeit.webp" alt="Maria Tamegger mit ihrem Koffer voller Blütenessenzen" style="object-position:72% 40%"><span class="schild">Maria Tamegger</span></div>
+  <div><h2>Mein Beruf ist meine Berufung.</h2>
+    <p class="lead">Ich arbeite in vierter Generation achtsam mit Natur und Mensch. Meine beste Lehrerin war meine Mutter. Gelernt habe ich weltweit: bei Ärzten, Priestern, Heilern, Schamanen und Pionieren des biologischen Landbaus. Dieses Wissen gebe ich heute in meiner Praxis weiter, an Menschen wie an Tiere.</p>
+    <ul class="jahre">
+      <li><b>1983</b><span>Beginn der Praxisarbeit mit Bachblüten und Humanenergetik</span></li>
+      <li><b>1990 – 2001</b><span>Pionierarbeit mit „Tischlein deck dich Biopartyservice“: biologische Vollwerternährung in ganz Österreich</span></li>
+      <li><b>Seit über 10 Jahren</b><span>Leiterin der Blütenessenzen-Forschungsgruppe „Marias Blüten der Achtsamkeit“</span></li>
+      <li><b>Heute</b><span>Ausbildungsleiterin der Schule für Lebensmentoren, Hildegard-von-Bingen-Botschafterin, Referentin der VHS Kärnten und der FNL</span></li>
+    </ul>
+    <div class="methoden"><h3>Methoden &amp; Schwerpunkte</h3><p>Bachblüten nach Dr. Bach, 12 Heiler im Horoskop, Cranio Sacral Balancing, Aura &amp; Schutzrituale, Russische Methoden, VAK-Coaching mit Heilzahlen, Wachsheilungen, Energetischer Hausputz, Räuchern &amp; Zeremonien, Hildegard-Heilkunde, Biophotonik</p></div>
   </div>
-</section>
+</div></section>
+<ul class="breite partner"><li><b>Fischl Apotheke</b><span>Klagenfurt am Wörthersee</span></li><li><b>Volkshochschule</b><span>Kärnten · Referentin</span></li><li><b>FNL</b><span>Freunde Naturgemäßer Lebensweise</span></li><li><b>Vitarights</b><span>Biophotonik-Partnerin</span></li></ul>
 
-<!-- LEBENSFLASCHE -->
-<section class="flask" id="lebensflasche">
-  <div class="wrap flask-grid">
-    <div class="flask-img reveal">
-      <img src="assets/img/veilchen-amethyst.webp" alt="Blüten und Edelstein">
-      <div class="voucher"><strong>€ 10,–</strong><span>Gutschein für Ihre<br>persönliche Erstberatung</span></div>
-    </div>
-    <div class="reveal">
-      <div class="eyebrow">Persönliche Notfall- &amp; Lebensflasche</div>
-      <h2>Eine Mischung, die nur <em>Ihr</em> Leben schreibt.</h2>
-      <p class="lead" style="margin-top:18px">Ihre Sonne und Ihre Planeten stehen im Mittelpunkt. Die Lebensflasche begleitet Sie wie ein Schlüssel bei Fragen zu Partnerschaft, Beruf und Berufung, Geld, Gesundheit und Lebensfreude, und in schwierigen Zeiten.</p>
-      <div class="steps">
-        <div class="step"><div class="n">1</div><div><h4>Daten schicken</h4><p>Geburtsdatum, <strong>genaue</strong> Geburtszeit (erhältlich beim Standesamt) und Geburtsort, per E-Mail, SMS oder WhatsApp.</p></div></div>
-        <div class="step"><div class="n">2</div><div><h4>Horoskopbesprechung</h4><p>Gemeinsam schauen wir auf Ihre „12 Heiler“ nach Dr. Bach: Was stärkt und nährt Sie jetzt?</p></div></div>
-        <div class="step"><div class="n">3</div><div><h4>Ihre Meistermischung</h4><p>Ihre persönliche Bachblütenmischung, auf Wunsch ergänzt durch ein individuelles Auraspray.</p></div></div>
-      </div>
-      <a href="#kontakt" class="btn btn-primary">Beratungstermin reservieren</a>
-    </div>
-  </div>
-</section>
-
-<!-- WORKSHOPS -->
-<section id="workshops">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Seminare &amp; Workshops</div>
-      <h2>Gemeinsam lernen, erleben, verkosten</h2>
-      <p class="lead" style="margin-top:16px">Mit Begeisterung und im Miteinander geht vieles leichter. Kurzworkshops in kleinen Gruppen: Anmeldung erbeten, Teilnehmerzahl begrenzt.</p>
-    </div>
-    <div class="ws-filter reveal">
-      <button class="active" data-f="all">Alle</button>
-      <button data-f="bach">Bachblüten</button>
-      <button data-f="hildegard">Hildegard</button>
-      <button data-f="raeuchern">Räuchern &amp; Rituale</button>
-      <button data-f="koerper">Körper</button>
-    </div>
-    <div class="ws-list">
-      <div class="ws reveal" data-c="bach"><div class="cat">Bachblüten</div><div><h3>Bachblüten &amp; Marias Blüten der Achtsamkeit in der Natur</h3><p>Ein Workshop im Freien mit dem Wunder der Blütenessenzen.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="bach"><div class="cat">Bachblüten</div><div><h3>Vitamine für die Seele</h3><p>Praktische Anwendung der Blütenessenzen, ganz einfach für die Hausapotheke.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="hildegard"><div class="cat">Hildegard</div><div><h3>Maitrunk, Herzwein, Nervenkeks &amp; „Die kleine Herzkur“</h3><p>Hilfreich bei Überforderung und Herzschmerz, von Liebeskummer bis Trauerarbeit. Mit Verkostung.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="hildegard koerper"><div class="cat">Hildegard</div><div><h3>Unsere Wirbelsäule und die Geisteskräfte</h3><p>Nach Hildegard von Bingen. Freiwilliger Energieausgleich, begrenzte Teilnehmeranzahl.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="koerper"><div class="cat">Körper</div><div><h3>Wohlfühlarbeit &amp; geistige Aufrichtung der Wirbelsäule</h3><p>Kann bei Beckenschiefstand, Beinlängendifferenz oder Kieferproblemen hilfreich sein. Inklusive der 35 Tugenden.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="raeuchern"><div class="cat">Rituale</div><div><h3>Räuchern, heilige Zeremonien &amp; Agni Hotra</h3><p>Energetischer Hausputz und das heilige Feuer im Kurzworkshop.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-      <div class="ws reveal" data-c="raeuchern"><div class="cat">Rituale</div><div><h3>Heimische Räucherkräuter kennenlernen</h3><p>Spezielle Gewittermischung und Agni-Hotra-Praxis mit gemeinsamem Feuerritual.</p></div><a href="#kontakt" class="btn btn-ghost">Anfragen</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIAL -->
-<section class="impulse" id="impulskarte">
-  <div class="wrap impulse-grid">
-    <div class="reveal">
-      <div class="eyebrow">Impulskarten</div>
-      <h2>Was brauchen Sie gerade?</h2>
-      <p class="lead">Atmen Sie tief durch und ziehen Sie Ihre persönliche Karte. Hinter jeder der 23 Karten öffnet sich ein Portal in ihre eigene Welt.</p>
-      <a href="karte-ziehen.html" class="btn btn-primary">Karte ziehen
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <a class="faecher reveal" href="karte-ziehen.html" tabindex="-1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></a>
-  </div>
-</section>
-
-<section class="testi">
-  <div class="wrap reveal">
-    <blockquote>„Mein kleiner Jakobsweg, der Weg zu mir selbst.“</blockquote>
-    <cite>Teilnehmerinnen und Teilnehmer über den Diplomlehrgang</cite>
-  </div>
-</section>
-
-<!-- HILDEGARD -->
-<section class="hildegard" id="hildegard">
-  <div class="wrap hg-grid">
-    <div class="reveal">
-      <div class="eyebrow">Hildegard von Bingen Botschafterin</div>
-      <h2>Vom Konsumenten zurück zum Ursprung</h2>
-      <p class="lead" style="margin-top:18px">Gemeinsam mit interessierten Menschen baue ich das Wissen der Hildegard von Bingen auf und stärke es: vom Feld bis auf den Teller, von der Quelle bis ins Glas.</p>
-      <a href="#workshops" class="btn btn-primary" style="margin-top:30px">Hildegard-Workshops ansehen</a>
-    </div>
-    <div class="chain reveal">
-      <div>Biobauern, Feldfrüchte &amp; Gewürze</div>
-      <div>Hildegard-Dinkel &amp; Mühlentechnik</div>
-      <div>Quitte, Mispel, Edelkastanie &amp; Kornelkirsche</div>
-      <div>Heilkräuter &amp; Sträucher</div>
-      <div>Vom Imker zum Honig</div>
-      <div>Artgerechte Tierhaltung</div>
-      <div>Wasser als Quelle allen Lebens</div>
-      <div>Heimische Winzer</div>
-      <div>Ärzte für den Hildegard-Aderlass</div>
-      <div>Apotheken &amp; Naturkostläden</div>
-      <div>Ernährungsumstellung &amp; Entlastungstage</div>
-      <div>Regionale Gastronomie</div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="ueber-mich">
-  <div class="wrap about-grid">
-    <div class="portrait reveal">
-      <!-- Vorläufig: bestehendes Foto. Ideal wäre ein neues, professionelles Portrait im Hochformat. -->
-      <div class="ph" style="padding:0;border:0;overflow:hidden;box-shadow:var(--shadow)">
-        <img src="assets/img/marias-blueten-der-achtsamkeit.webp" alt="Maria Tamegger mit Marias Blüten der Achtsamkeit" style="width:100%;height:100%;object-fit:cover;object-position:70% center">
-      </div>
-      <div class="sig">Maria Tamegger</div>
-      <p style="color:var(--muted);font-size:.92rem">Humanenergetikerin &amp; ganzheitliche Naturheiltherapeutin<br>St. Veit an der Glan, Kärnten</p>
-    </div>
-    <div class="reveal">
-      <div class="eyebrow">Über mich</div>
-      <h2>Mein Beruf ist meine Berufung.</h2>
-      <p class="lead" style="margin-top:18px">Ich arbeite in vierter Generation achtsam mit Natur und Mensch. Meine beste Lehrerin war meine Mutter. Gelernt habe ich weltweit: bei Ärzten, Priestern, Heilern, Schamanen und Pionieren des biologischen Landbaus. Dieses Wissen gebe ich heute in meiner Praxis weiter, an Menschen wie an Tiere.</p>
-
-      <div class="timeline">
-        <div class="tl"><div class="yr">1983</div><p>Beginn der Praxisarbeit mit Bachblüten und Humanenergetik</p></div>
-        <div class="tl"><div class="yr">1990 – 2001</div><p>Pionierarbeit mit „Tischlein deck dich Biopartyservice“: biologische Vollwerternährung in ganz Österreich</p></div>
-        <div class="tl"><div class="yr">Seit über 10 Jahren</div><p>Leiterin der Blütenessenzen-Forschungsgruppe „Marias Blüten der Achtsamkeit“</p></div>
-        <div class="tl"><div class="yr">Heute</div><p>Ausbildungsleiterin der Schule für Lebensmentoren, Hildegard-von-Bingen-Botschafterin, Referentin der VHS Kärnten und der FNL</p></div>
-      </div>
-
-      <h3 style="margin-top:20px">Methoden &amp; Schwerpunkte</h3>
-      <div class="methods">
-        <span>Bachblüten nach Dr. Bach</span><span>12 Heiler im Horoskop</span><span>Cranio Sacral Balancing</span>
-        <span>Aura &amp; Schutzrituale</span><span>Russische Methoden</span><span>VAK-Coaching mit Heilzahlen</span>
-        <span>Wachsheilungen</span><span>Energetischer Hausputz</span><span>Räuchern &amp; Zeremonien</span>
-        <span>Hildegard-Heilkunde</span><span>Biophotonik</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PARTNER -->
-<div class="partners">
-  <div class="wrap partner-row">
-    <div class="partner reveal"><b>Fischl Apotheke</b><span>Klagenfurt am Wörthersee</span></div>
-    <div class="partner reveal"><b>Volkshochschule</b><span>Kärnten · Referentin</span></div>
-    <div class="partner reveal"><b>FNL</b><span>Freunde Naturgemäßer Lebensweise</span></div>
-    <div class="partner reveal"><b>Vitarights</b><span>Biophotonik-Partnerin</span></div>
-  </div>
+<section class="breite luft fragen" style="padding-top:clamp(40px,5vw,70px)">
+  <div><h2>Gut zu wissen</h2><p class="lead">Ihre Frage ist nicht dabei? Rufen Sie mich einfach an, ich nehme mir gerne Zeit für ein Vorgespräch.</p></div>
+  <div><details open><summary>Brauche ich Vorkenntnisse für den Diplomlehrgang?</summary><p>Nein. Wichtig ist die Bereitschaft zu lernen und die Offenheit für die Natur. Begleitend zu den Seminaren gibt es ein Heimstudium nach Literaturliste.</p></details>
+<details><summary>Kann ich auch online teilnehmen?</summary><p>Ja. Der Lehrgang verbindet Präsenztage in der Natur mit 10 Zoom-Meetings. So können Sie einen großen Teil bequem von zu Hause aus absolvieren.</p></details>
+<details><summary>Wie läuft eine Beratung zur Lebensflasche ab?</summary><p>Sie senden mir Geburtsdatum, genaue Geburtszeit und Geburtsort. In der Horoskopbesprechung erarbeiten wir Ihre persönliche Bachblütenmischung, auf Wunsch auch als Auraspray. Für die Erstberatung erhalten Sie einen Gutschein über € 10,–.</p></details>
+<details><summary>Wo erhalte ich „Marias Blüten der Achtsamkeit“?</summary><p>Online über spagyrik.at und als fertige Mischungen in der Fischl Apotheke in Klagenfurt am Wörthersee.</p></details>
+<details><summary>Bieten Sie den energetischen Hausputz auch für Betriebe und Ställe an?</summary><p>Ja, für Wohnungen, Häuser, Geschäftsgebäude, Gutsbetriebe und Stallungen, außerdem zur Begleitung von Tieren, etwa bei Transporten, Tierarztbesuchen oder einem neuen Stall.</p></details>
 </div>
-
-<!-- FAQ -->
-<section>
-  <div class="wrap faq-grid">
-    <div class="reveal">
-      <div class="eyebrow">Häufige Fragen</div>
-      <h2>Gut zu wissen</h2>
-      <p class="lead" style="margin-top:16px">Ihre Frage ist nicht dabei? Rufen Sie mich einfach an, ich nehme mir gerne Zeit für ein Vorgespräch.</p>
-    </div>
-    <div class="reveal">
-      <details open><summary>Brauche ich Vorkenntnisse für den Diplomlehrgang?</summary><p>Nein. Wichtig ist die Bereitschaft zu lernen und die Offenheit für die Natur. Begleitend zu den Seminaren gibt es ein Heimstudium nach Literaturliste.</p></details>
-      <details><summary>Kann ich auch online teilnehmen?</summary><p>Ja. Der Lehrgang verbindet Präsenztage in der Natur mit 10 Zoom-Meetings. So können Sie einen großen Teil bequem von zu Hause aus absolvieren.</p></details>
-      <details><summary>Wie läuft eine Beratung zur Lebensflasche ab?</summary><p>Sie senden mir Geburtsdatum, genaue Geburtszeit und Geburtsort. In der Horoskopbesprechung erarbeiten wir Ihre persönliche Bachblütenmischung, auf Wunsch auch als Auraspray. Für die Erstberatung erhalten Sie einen Gutschein über € 10,–.</p></details>
-      <details><summary>Wo erhalte ich „Marias Blüten der Achtsamkeit“?</summary><p>Online über spagyrik.at und als fertige Mischungen in der Fischl Apotheke in Klagenfurt am Wörthersee.</p></details>
-      <details><summary>Bieten Sie den energetischen Hausputz auch für Betriebe und Ställe an?</summary><p>Ja, für Wohnungen, Häuser, Geschäftsgebäude, Gutsbetriebe und Stallungen, außerdem zur Begleitung von Tieren, etwa bei Transporten, Tierarztbesuchen oder einem neuen Stall.</p></details>
-    </div>
-  </div>
 </section>
 
-<!-- KONTAKT -->
-<section class="contact" id="kontakt">
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <div class="eyebrow">Kontakt</div>
-      <h2>Lassen Sie uns sprechen.</h2>
-      <p class="lead" style="margin-top:16px">Für Anmeldungen, Beratungstermine oder eine telefonische Vorbesprechung bin ich gerne für Sie da.</p>
-      <div class="c-info">
-        <a class="c-item" href="tel:+4369911446756">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg></div>
-          <div><small>Telefon</small>+43 699 11 44 67 56</div>
-        </a>
-        <a class="c-item" href="https://wa.me/4369911446756" target="_blank" rel="noopener">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 01-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1121 11.5z"/></svg></div>
-          <div><small>WhatsApp</small>Nachricht schreiben</div>
-        </a>
-        <a class="c-item" href="mailto:tamegger.wellnesshome@gmail.com">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
-          <div><small>E-Mail</small>tamegger.wellnesshome@gmail.com</div>
-        </a>
-        <div class="c-item">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0114 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
-          <div><small>Praxis</small>Taggenbrunn 22, 9300 St. Veit an der Glan</div>
-        </div>
-      </div>
-    </div>
-    <form class="reveal" id="cform">
-      <h3 style="margin-bottom:24px">Anfrage senden</h3>
-      <div class="row">
-        <div><label for="n">Name</label><input id="n" required></div>
-        <div><label for="t">Telefon</label><input id="t" type="tel"></div>
-      </div>
-      <label for="e">E-Mail</label><input id="e" type="email" required>
-      <label for="i">Ich interessiere mich für</label>
-      <select id="i">
-        <option>Diplomlehrgang Bachblüten &amp; Energiearbeit</option>
-        <option>Persönliche Lebensflasche</option>
-        <option>Energetischer Hausputz</option>
-        <option>Workshop / Seminar</option>
-        <option>Vortrag für meine Gruppe</option>
-        <option>Sonstiges</option>
-      </select>
-      <label for="m">Ihre Nachricht</label><textarea id="m"></textarea>
-      <label class="consent"><input type="checkbox" required> Ich bin mit der Verarbeitung meiner Daten zur Beantwortung meiner Anfrage einverstanden (siehe Datenschutzerklärung).</label>
-      <button class="btn btn-primary" type="submit">Anfrage senden
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-    </form>
+<section class="kontakt luft" id="kontakt">
+  <img loading="lazy" class="deko" src="assets/bilder/s-stern.webp" alt="" style="width:230px;left:-70px;bottom:-60px"><img loading="lazy" class="deko" src="assets/bilder/s-apfel.webp" alt="" style="width:170px;left:150px;bottom:-96px"><img loading="lazy" class="deko" src="assets/bilder/s-ginster.webp" alt="" style="width:190px;right:-60px;top:-50px">
+  <div class="breite"><div>
+    <h2>Lassen Sie uns sprechen.</h2><p class="lead" style="margin-top:18px">Für Anmeldungen, Beratungstermine oder eine telefonische Vorbesprechung bin ich gerne für Sie da.</p>
+    <ul class="wege"><li><a href="tel:+4369911446756"><span>Telefon</span><b>+43 699 11 44 67 56</b></a></li><li><a href="https://wa.me/4369911446756" target="_blank" rel="noopener"><span>WhatsApp</span><b>Nachricht schreiben</b></a></li><li><a href="mailto:tamegger.wellnesshome@gmail.com"><span>E-Mail</span><b>tamegger.wellnesshome@gmail.com</b></a></li><li><div><span>Praxis</span><b>Taggenbrunn 22, 9300 St. Veit an der Glan</b></div></li></ul>
+  </div>
+  <form id="cform">
+    <h3>Anfrage senden</h3>
+    <div class="zwei"><div><label for="n">Name</label><input id="n" autocomplete="name" required></div><div><label for="t">Telefon</label><input id="t" type="tel" autocomplete="tel"></div></div>
+    <label for="e">E-Mail</label><input id="e" type="email" autocomplete="email" required>
+    <label for="i">Ich interessiere mich für</label>
+    <select id="i"><option>Diplomlehrgang Bachblüten &amp; Energiearbeit</option><option>Persönliche Lebensflasche</option><option>Energetischer Hausputz</option><option>Workshop / Seminar</option><option>Vortrag für meine Gruppe</option><option>Sonstiges</option></select>
+    <label for="m">Ihre Nachricht</label><textarea id="m"></textarea>
+    <label class="consent"><input type="checkbox" required><span>Ich bin mit der Verarbeitung meiner Daten zur Beantwortung meiner Anfrage einverstanden (siehe <a href="datenschutz.html">Datenschutzerklärung</a>).</span></label>
+    <button class="knopf" type="submit">Anfrage senden</button>
+  </form>
   </div>
 </section>
-
+</main>
 <footer>
-  <div class="wrap">
-    <div class="f-grid">
-      <div>
-        <div class="f-brand"><img src="assets/img/logo.webp" alt=""><span>Schule für Lebensmentoren</span></div>
-        <p>Maria Tamegger: ganzheitliche Naturheiltherapeutin und Humanenergetikerin. Mitglied der Wirtschaftskammer Kärnten.</p>
-      </div>
+  <div class="breite">
+    <div class="fuss">
+      <div><div class="marke"><img loading="lazy" src="assets/img/logo.webp" alt=""><span>Schule für<br>Lebensmentoren</span></div><p>Maria Tamegger: ganzheitliche Naturheiltherapeutin und Humanenergetikerin. Mitglied der Wirtschaftskammer Kärnten.</p></div>
       <div><h4>Angebot</h4><ul><li><a href="#lehrgang">Diplomlehrgang</a></li><li><a href="#lebensflasche">Lebensflasche</a></li><li><a href="#angebote">Energetischer Hausputz</a></li><li><a href="#workshops">Workshops</a></li></ul></div>
       <div><h4>Mehr</h4><ul><li><a href="#hildegard">Hildegard von Bingen</a></li><li><a href="#ueber-mich">Über mich</a></li><li><a href="karte-ziehen.html">Impulskarte ziehen</a></li><li><a href="https://www.spagyrik.at" target="_blank" rel="noopener">Blütenessenzen bestellen</a></li></ul></div>
       <div><h4>Kontakt</h4><ul><li>Taggenbrunn 22</li><li>9300 St. Veit an der Glan</li><li><a href="tel:+4369911446756">+43 699 11 44 67 56</a></li><li><a href="mailto:tamegger.wellnesshome@gmail.com">E-Mail schreiben</a></li></ul></div>
     </div>
-    <p class="disclaimer"><strong>Hinweis:</strong> Die angebotenen energetischen Methoden und Beratungen dienen der Aktivierung der körpereigenen Kräfte und ersetzen keine ärztliche Diagnose oder Behandlung. Es werden keine Diagnosen gestellt und keine Heilversprechen gegeben.</p>
-    <div class="f-bottom"><span>© <span id="yr"></span> Schule für Lebensmentoren · Maria Tamegger</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
+    <p class="hinweis">Hinweis: Die angebotenen energetischen Methoden und Beratungen dienen der Aktivierung der körpereigenen Kräfte und ersetzen keine ärztliche Diagnose oder Behandlung. Es werden keine Diagnosen gestellt und keine Heilversprechen gegeben.</p>
+    <div class="ganz-unten"><span>© <span id="yr"></span> Schule für Lebensmentoren · Maria Tamegger</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
   </div>
 </footer>
-
 <script src="assets/js/main.js" defer></script>
+<script>
+// Portalvideo läuft nur, solange es zu sehen ist
+(() => { const v = document.querySelector('.portal video'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; new IntersectionObserver((e) => e[0].isIntersecting ? v.play().catch(() => {}) : v.pause(), { rootMargin: '150px' }).observe(v); })();
+// Zwölf Schalen wandern langsam auf einer Ellipse um die Überschrift
+(() => { const s = document.querySelector('.start'), L = [...s.querySelectorAll('.schale')], ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; let da = true, t = 0, l = 0;
+  const setze = () => { const r = s.querySelector('.ring'), B = r.clientWidth, H = r.clientHeight, g = L[0].offsetWidth, eng = B < 861, rx = eng ? B * .5 - g * .32 : B / 2 - g * .58, ry = H / 2 - g * (eng ? .56 : .16), N = 240, P = [], S = [0]; for (let i = 0; i <= N; i++) { const a = i / N * 6.28319; P.push([Math.cos(a) * rx, Math.sin(a) * ry]); if (i) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); } const U = S[N];
+    L.forEach((e, i) => { const d = ((i / L.length + t / 150) % 1) * U; let j = S.findIndex((x) => x > d); const k = (d - S[j - 1]) / (S[j] - S[j - 1]); e.style.transform = `translate(${P[j - 1][0] + (P[j][0] - P[j - 1][0]) * k}px,${P[j - 1][1] + (P[j][1] - P[j - 1][1]) * k}px) rotate(${t * 2.4 + i * 30}deg)`; }); };
+  const lauf = (z) => { const d = Math.min(.05, (z - l) / 1000); l = z; if (da && !document.hidden) { t += d; setze(); } requestAnimationFrame(lauf); };
+  new IntersectionObserver((e) => da = e[0].isIntersecting).observe(s); addEventListener('resize', setze); t = .001; setze(); if (!ruhig) requestAnimationFrame(lauf); })();
+</script>
 </body>
 </html>
